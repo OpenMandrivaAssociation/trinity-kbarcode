@@ -17,7 +17,7 @@
 
 Name:			trinity-%{tde_pkg}
 Version:		14.1.6
-Release:		1
+Release:		2
 Summary:		barcode and label printing application for Trinity
 Group:			Applications/Utilities
 URL:			http://www.kbarcode.net
